@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.env
+tasks.db
+news.csv
+news.json
+HN_posts_year_to_Sep_26_2016.csv
+HN_posts_year_to_Sep_26_2016.zip
+charts.png
